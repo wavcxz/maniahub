@@ -9,7 +9,7 @@ anything.
 
 [What you can do](#what-you-can-do) · [How it works](#how-the-comparison-works) · [Local preview](#run-the-local-preview) · [Next steps](#next-steps)
 
-![ManiaHub's score comparison table with 4K selected](docs/local-preview.png)
+![ManiaHub's score comparison table with 4K selected](local-preview.png)
 
 *ManiaHub’s local preview showing sample score comparisons with the 4K filter selected.*
 
